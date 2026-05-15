@@ -1,0 +1,6 @@
+Indian Road Accidents Analysis — Power BI Dashboard
+This project is an interactive Power BI dashboard built to analyze 20,000 Indian road accident records spanning from 2022 to 2025. The dataset contains 24 features covering accident location, time, road type, weather conditions, cause, and severity. The dashboard has two pages — a main overview page with KPI cards, an interactive map, donut chart, and state-wise breakdown, and a detailed analysis page with 6 charts covering hourly trends, day of week patterns, accident causes, weather impact, top dangerous cities, and road type severity. Key findings include Maharashtra being the most accident-prone state with 5,000+ cases, distraction being the #1 cause, and 3,000+ fatal accidents recorded over 3 years. The project was built using Power BI Desktop with DAX measures for calculated columns and custom sorting. Tools used include Power BI, DAX, and CSV data processing.
+
+
+<img width="1378" height="778" alt="Screenshot 2026-05-14 062624" src="https://github.com/user-attachments/assets/34312bbb-e325-4285-92b8-3aedca6d1463" />
+<img width="1381" height="778" alt="Screenshot 2026-05-14 062640" src="https://github.com/user-attachments/assets/741dbc26-3c84-4208-bd7e-83b246d1427e" />
